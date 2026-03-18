@@ -6,3 +6,5 @@ logs/
 users.private.json
 *.bak.*
 IMPLEMENTATION.md
+*.backup.*
+*~
