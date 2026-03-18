@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "passwordPolicy": {
+    "minLength": 8
+  },
+  "users": [
+    {
+      "id": "admin",
+      "name": "Administrator",
+      "role": "admin",
+      "enabled": true,
+      "mustChangePassword": true,
+      "createdAt": "2026-01-01T00:00:00.000Z",
+      "updatedAt": "2026-01-01T00:00:00.000Z",
+      "lastLoginAt": null,
+      "password": {
+        "salt": "<generated-at-runtime>",
+        "hash": "<generated-at-runtime>"
+      }
+    }
+  ]
+}
